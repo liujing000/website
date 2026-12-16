@@ -42,3 +42,5 @@
 .contact-status{display:flex;flex-direction:column}.contact-status .contact-channels{flex:1;grid-template-rows:repeat(4,minmax(0,1fr))}.contact-status .contact-channels a{min-height:0}
 
 .terminal-strip .system-status{margin-left:auto}
+
+.work-product-card>.work-product-cover-fill>img{object-fit:cover;object-position:center top}
